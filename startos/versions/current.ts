@@ -1,18 +1,18 @@
 import { IMPOSSIBLE, VersionInfo } from '@start9labs/start-sdk'
 
 export const current = VersionInfo.of({
-  version: '3.5.2:0',
+  version: '3.5.2:1',
   releaseNotes: {
     en_US:
-      'Updated Seerr to 3.5.2, which fixes three security vulnerabilities. Requires StartOS 0.4.2 or later. Full release notes: https://github.com/seerr-team/seerr/releases/tag/v3.5.2',
+      'Connect Radarr and Sonarr works again with current Radarr and Sonarr, which moved where they publish their API key. Requires Radarr 6.4.4.10685:6 or later and Sonarr 4.0.20.3014:7 or later.',
     es_ES:
-      'Seerr actualizado a 3.5.2, que corrige tres vulnerabilidades de seguridad. Requiere StartOS 0.4.2 o posterior. Notas de la versión completas: https://github.com/seerr-team/seerr/releases/tag/v3.5.2',
+      'Conectar Radarr y Sonarr vuelve a funcionar con las versiones actuales de Radarr y Sonarr, que cambiaron el lugar donde publican su clave de API. Requiere Radarr 6.4.4.10685:6 o posterior y Sonarr 4.0.20.3014:7 o posterior.',
     de_DE:
-      'Seerr auf 3.5.2 aktualisiert. Behebt drei Sicherheitslücken. Erfordert StartOS 0.4.2 oder neuer. Vollständige Versionshinweise: https://github.com/seerr-team/seerr/releases/tag/v3.5.2',
+      'Radarr und Sonarr verbinden funktioniert wieder mit den aktuellen Versionen von Radarr und Sonarr, die den Ablageort ihres API-Schlüssels geändert haben. Erfordert Radarr 6.4.4.10685:6 oder neuer und Sonarr 4.0.20.3014:7 oder neuer.',
     pl_PL:
-      'Zaktualizowano Seerr do 3.5.2, który naprawia trzy luki bezpieczeństwa. Wymaga StartOS 0.4.2 lub nowszego. Pełne informacje o wydaniu: https://github.com/seerr-team/seerr/releases/tag/v3.5.2',
+      'Akcja „Połącz Radarr i Sonarr” znów działa z aktualnymi wersjami Radarr i Sonarr, które zmieniły miejsce publikowania klucza API. Wymaga Radarr 6.4.4.10685:6 lub nowszego oraz Sonarr 4.0.20.3014:7 lub nowszego.',
     fr_FR:
-      'Seerr mis à jour vers 3.5.2, qui corrige trois failles de sécurité. Nécessite StartOS 0.4.2 ou une version ultérieure. Notes de version complètes : https://github.com/seerr-team/seerr/releases/tag/v3.5.2',
+      'L’action « Connecter Radarr et Sonarr » fonctionne de nouveau avec les versions actuelles de Radarr et Sonarr, qui ont changé l’emplacement où ils publient leur clé d’API. Nécessite Radarr 6.4.4.10685:6 ou une version ultérieure et Sonarr 4.0.20.3014:7 ou une version ultérieure.',
   },
   migrations: {
     up: async ({ effects }) => {},
